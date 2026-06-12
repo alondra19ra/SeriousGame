@@ -330,7 +330,7 @@ MonoBehaviour:
   <trackablesChanged>k__BackingField:
     m_PersistentCalls:
       m_Calls: []
-  m_RaycastPrefab: {fileID: 0}
+  m_RaycastPrefab: {fileID: 2531037471638799402, guid: 824d0127adbb80c4c981ea5b5da53296, type: 3}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
