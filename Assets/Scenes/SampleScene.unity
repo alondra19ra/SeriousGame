@@ -258,6 +258,7 @@ GameObject:
   - component: {fileID: 711746834}
   - component: {fileID: 711746836}
   - component: {fileID: 711746837}
+  - component: {fileID: 711746838}
   m_Layer: 0
   m_Name: XR Origin
   m_TagString: Untagged
@@ -331,6 +332,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_RaycastPrefab: {fileID: 2531037471638799402, guid: 824d0127adbb80c4c981ea5b5da53296, type: 3}
+--- !u!114 &711746838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 711746833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 072e579ea7de80c468adf421c3254034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARPlaceCube
+  raycastManager: {fileID: 711746837}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -641,7 +655,7 @@ MonoBehaviour:
   m_AutoFocus: 1
   m_ImageStabilization: 0
   m_LightEstimation: 0
-  m_FacingDirection: 2
+  m_FacingDirection: 1
   m_RenderMode: 0
 --- !u!81 &2051575669
 AudioListener:
